@@ -1,0 +1,13 @@
+{
+  "name": "secure-messenger-attacker",
+  "version": "1.0.0",
+  "description": "MITM Attack Demonstration Scripts",
+  "scripts": {
+    "mitm-vulnerable": "node mitm_vulnerable_dh.js",
+    "mitm-protected": "node mitm_protected_ecdh.js",
+    "replay": "node replay_attack_demo.js",
+    "all": "node mitm_vulnerable_dh.js && node mitm_protected_ecdh.js && node replay_attack_demo.js"
+  },
+  "dependencies": {}
+}
+
